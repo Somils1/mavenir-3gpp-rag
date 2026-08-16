@@ -1,0 +1,34 @@
+# UI
+streamlit
+
+# LangChain
+langchain
+langchain-community
+langchain-chroma
+langchain-groq
+langchain-text-splitters
+
+# PDF processing
+pypdf
+
+# Embeddings
+sentence-transformers
+
+# Vector database
+chromadb
+
+# Keyword retrieval
+rank-bm25
+
+# Reranking / ML
+transformers
+torch
+
+# Environment variables
+python-dotenv
+
+# Numerical processing
+numpy
+
+# Evaluation
+scikit-learn
